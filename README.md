@@ -3,6 +3,12 @@
 This application stores TOTP secrets in an encrypted SQLite database.  
 The database is decrypted using a passphrase which can be entered manually, or fetched from StoredSafe.
 
+## Dependencies (pip)
+
+- storedsafe
+- requests
+- cryptography
+
 ## Usage
 
 ```bash
